@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How We Build — The SquareBuild Stage-by-Stage Construction Process | Zimbabwe</title>
+  <meta name="description" content="Discover the SquareBuild construction process: 7 documented build stages, stage-gate payment system, daily WhatsApp updates. Transparent project management for homeowners in Zimbabwe.">
+  <meta name="keywords" content="construction process Zimbabwe, stage payment builder Harare, how to build a house Zimbabwe, construction project management Harare, builder accountability Zimbabwe">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://squarebuild.co.zw/process.html">
+  <meta property="og:title" content="How We Build — The SquareBuild Process">
+  <meta property="og:description" content="7 documented build stages. You pay only when each stage is verified. Daily WhatsApp updates. Serving Zimbabwe homeowners with transparency.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .build-stage { display:grid; grid-template-columns:80px 1fr; gap:28px; padding:44px 0; border-bottom:1px solid var(--border); align-items:start; }
+    .build-stage:last-child { border-bottom:none; }
+    .build-stage__num { font-family:var(--font-display); font-size:72px; font-weight:800; color:var(--orange); line-height:1; opacity:.5; text-align:right; }
+    .build-stage__body h3 { font-size:clamp(20px,2.8vw,30px); text-transform:uppercase; color:var(--navy); margin-bottom:10px; }
+    .build-stage__body p { font-size:15px; margin-bottom:12px; max-width:640px; }
+    .stage-specs { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+    .spec-tag { display:inline-flex; align-items:center; gap:6px; background:var(--bg-light); border:1px solid var(--border); border-radius:var(--r); padding:5px 11px; font-size:11px; font-weight:600; letter-spacing:0.07em; text-transform:uppercase; color:var(--slate); }
+    .spec-tag i { color:var(--orange); font-size:10px; }
+    .pay-gate { display:inline-flex; align-items:center; gap:8px; background:var(--orange-pale); border:1px solid rgba(230,126,34,.25); border-radius:var(--r); padding:7px 14px; margin-top:16px; font-size:12px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--orange-deep); }
+    .pay-gate i { font-size:11px; }
+    .flow-wrap { display:flex; align-items:stretch; gap:0; overflow-x:auto; padding-bottom:10px; margin:44px 0; -webkit-overflow-scrolling:touch; }
+    .flow-step { display:flex; align-items:center; }
+    .flow-box { background:var(--navy); border-radius:var(--r-md); padding:20px 16px; text-align:center; min-width:124px; flex-shrink:0; }
+    .flow-box__ico { font-size:20px; color:var(--orange); margin-bottom:8px; }
+    .flow-box__lbl { font-family:var(--font-display); font-size:13px; font-weight:700; text-transform:uppercase; color:#fff; line-height:1.2; }
+    .flow-box.hl { background:var(--orange); }
+    .flow-box.hl .flow-box__ico,.flow-box.hl .flow-box__lbl { color:#fff; }
+    .flow-arrow { width:32px; flex-shrink:0; display:flex; align-items:center; justify-content:center; color:var(--slate-mid); font-size:14px; }
+    .wa-mock { background:var(--bg-light); border-radius:var(--r-md); padding:28px; border:1px solid var(--border); }
+    .wa-mock__label { font-size:11px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--text-muted); margin-bottom:18px; }
+    .wa-bubble { margin-bottom:12px; }
+    .wa-bubble--in  { background:#fff; border-radius:var(--r-md) var(--r-md) var(--r-md) 0; padding:13px 16px; box-shadow:var(--sh-sm); max-width:88%; }
+    .wa-bubble--out { background:var(--green-wa); border-radius:var(--r-md) var(--r-md) 0 var(--r-md); padding:13px 16px; max-width:75%; margin-left:auto; }
+    .wa-bubble p { font-size:13px; margin:0; }
+    .wa-bubble--in  p { color:var(--text-dark); }
+    .wa-bubble--out p { color:#fff; }
+    .wa-bubble__time { font-size:10px; margin-top:6px; text-align:right; }
+    .wa-bubble--in  .wa-bubble__time { color:var(--text-muted); }
+    .wa-bubble--out .wa-bubble__time { color:rgba(255,255,255,.7); }
+    @media(max-width:640px) { .build-stage { grid-template-columns:52px 1fr; gap:14px; } .build-stage__num { font-size:48px; } }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav__inner">
+    <a href="index.html" class="logo" aria-label="SquareBuild — Home">
+      <div class="logo__mark" aria-hidden="true"></div>
+      <div class="logo__text">
+        <span class="logo__name">SquareBuild</span>
+        <span class="logo__sub">Construction Services</span>
+      </div>
+    </a>
+    <div class="nav__links" role="menubar">
+      <a href="index.html" role="menuitem">Home</a>
+      <a href="about.html" role="menuitem">About</a>
+      <a href="services.html" role="menuitem">Services</a>
+      <a href="process.html" role="menuitem">How We Build</a>
+      <a href="pricing.html" role="menuitem">Pricing</a>
+      <a href="contact.html" role="menuitem">Contact</a>
+    </div>
+    <a href="https://wa.me/263783546566?text=Hi%20SquareBuild%2C%20I%27d%20like%20to%20get%20a%20quote%20for%20my%20project." class="btn btn--primary nav__cta-btn" target="_blank" rel="noopener noreferrer" aria-label="Get a quote on WhatsApp">
+      <i class="fab fa-whatsapp" aria-hidden="true"></i> Get a Quote
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<nav class="nav__drawer" id="nav-drawer" aria-label="Mobile navigation">
+  <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a>
+  <a href="process.html">How We Build</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a>
+  <a href="https://wa.me/263783546566?text=Hi%20SquareBuild%2C%20I%27d%20like%20to%20get%20a%20quote." class="btn btn--wa" target="_blank" rel="noopener noreferrer">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp
+  </a>
+</nav>
+<div class="nav__overlay" id="nav-overlay"></div>
+
+<!-- PAGE HERO -->
+<header class="page-hero" role="banner">
+  <div class="container">
+    <div class="page-hero__inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a><span class="sep" aria-hidden="true">/</span><span class="cur" aria-current="page">How We Build</span>
+      </nav>
+      <h1>The Build.<br>Stage by Stage.</h1>
+      <p class="page-hero__sub">Every SquareBuild project follows the same documented process — from the first site meeting to the final handover. Here is exactly what that looks like, and exactly when your payments align with physical progress.</p>
+    </div>
+  </div>
+</header>
+
+<main id="main-content">
+
+<!-- OVERVIEW -->
+<section class="section" aria-labelledby="process-overview-heading">
+  <div class="container">
+    <div class="section-hd section-hd--c anim">
+      <span class="accent-bar" aria-hidden="true"></span>
+      <h2 id="process-overview-heading">How It Works — The Overview</h2>
+      <p>Before we discuss a single brick, we want you to understand the system — because once you understand it, you'll see why no serious builder should operate any other way.</p>
+    </div>
+
+    <!-- FLOW DIAGRAM -->
+    <div class="flow-wrap anim" role="img" aria-label="Build process flow: Enquiry → Quote → Contract → Stage 1 → Verify and Pay → Next Stage → Final Handover">
+      <div class="flow-step"><div class="flow-box"><div class="flow-box__ico"><i class="fas fa-comments" aria-hidden="true"></i></div><div class="flow-box__lbl">Initial Enquiry</div></div></div>
+      <div class="flow-arrow" aria-hidden="true"><i class="fas fa-chevron-right"></i></div>
+      <div class="flow-step"><div class="flow-box"><div class="flow-box__ico"><i class="fas fa-file-lines" aria-hidden="true"></i></div><div class="flow-box__lbl">Written Quote</div></div></div>
+      <div class="flow-arrow" aria-hidden="true"><i class="fas fa-chevron-right"></i></div>
+      <div class="flow-step"><div class="flow-box hl"><div class="flow-box__ico"><i class="fas fa-handshake" aria-hidden="true"></i></div><div class="flow-box__lbl">Contract Signed</div></div></div>
+      <div class="flow-arrow" aria-hidden="true"><i class="fas fa-chevron-right"></i></div>
+      <div class="flow-step"><div class="flow-box"><div class="flow-box__ico"><i class="fas fa-hard-hat" aria-hidden="true"></i></div><div class="flow-box__lbl">Stage Begins</div></div></div>
+      <div class="flow-arrow" aria-hidden="true"><i class="fas fa-chevron-right"></i></div>
+      <div class="flow-step"><div class="flow-box hl"><div class="flow-box__ico"><i class="fas fa-lock-open" aria-hidden="true"></i></div><div class="flow-box__lbl">Verified &amp; Paid</div></div></div>
+      <div class="flow-arrow" aria-hidden="true"><i class="fas fa-chevron-right"></i></div>
+      <div class="flow-step"><div class="flow-box"><div class="flow-box__ico"><i class="fas fa-rotate-right" aria-hidden="true"></i></div><div class="flow-box__lbl">Next Stage</div></div></div>
+      <div class="flow-arrow" aria-hidden="true"><i class="fas fa-chevron-right"></i></div>
+      <div class="flow-step"><div class="flow-box"><div class="flow-box__ico"><i class="fas fa-flag-checkered" aria-hidden="true"></i></div><div class="flow-box__lbl">Final Handover</div></div></div>
+    </div>
+
+    <div style="background:var(--bg-light);border-radius:var(--r-md);padding:24px 28px;border-left:4px solid var(--orange);" class="anim">
+      <p style="font-size:15px;margin:0;"><strong>The core principle:</strong> Your financial commitment to each stage releases only after that stage is physically completed and verified against your approved plan. You are never paying for work that hasn't happened. This is how we operate on every project, without exception.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FULL STAGE-BY-STAGE -->
+<section class="section section--light" aria-labelledby="stages-heading">
+  <div class="container">
+    <div class="section-hd anim">
+      <span class="accent-bar" aria-hidden="true"></span>
+      <h2 id="stages-heading">The Full Build Process — Stage by Stage</h2>
+      <p>Every stage below is a physical checkpoint, documented with photographs before the next stage begins. Here is the complete anatomy of a SquareBuild new house construction.</p>
+    </div>
+
+    <div class="build-stage anim">
+      <div class="build-stage__num" aria-hidden="true">00</div>
+      <div class="build-stage__body">
+        <h3>Pre-Build: Quote, Plan Review &amp; Contract</h3>
+        <p>Before a single shovel of dirt moves, we review your building plan, understand your timeline, and prepare a written itemised labour quotation. The quotation breaks down each stage and its associated labour cost.</p>
+        <p>Once agreed, a formal contract is signed detailing the full scope of work, the payment schedule, and the responsibilities of both parties. No verbal commitments. No ambiguous handshakes. Everything in writing before day one.</p>
+        <div class="stage-specs" aria-label="Stage 0 specifications">
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Written quotation</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Plan review included</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Formal contract signed</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> No charge for quotation</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="build-stage anim">
+      <div class="build-stage__num" aria-hidden="true">01</div>
+      <div class="build-stage__body">
+        <h3>Setting Out &amp; Site Establishment</h3>
+        <p>The most underestimated stage of any build. If the setting out is wrong, everything built on top of it is wrong. We peg the building from the approved plan, establish profile boards at each corner, and verify all dimensions before any ground is broken.</p>
+        <p>This stage determines whether your rooms will be the correct size, your walls the correct length, and your structure correctly positioned on the plot. We measure and confirm before we proceed — not guess and adjust after.</p>
+        <div class="stage-specs">
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Plan-accurate pegging</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Profile boards at all corners</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Diagonal checks for squareness</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Photographed and documented</span>
+        </div>
+        <div class="pay-gate"><i class="fas fa-lock-open" aria-hidden="true"></i> Stage 1 Payment Released</div>
+      </div>
+    </div>
+
+    <div class="build-stage anim">
+      <div class="build-stage__num" aria-hidden="true">02</div>
+      <div class="build-stage__body">
+        <h3>Excavation &amp; Foundation</h3>
+        <p>Foundations carry every load the building will ever produce. We excavate to a minimum depth of 700mm, prepare a 150mm hardcore base, compact it correctly, and lay the foundation concrete in the correct mix ratio for the soil conditions on site.</p>
+        <p>This stage is photographed at every critical point — excavation depth, hardcore depth, concrete pour, and initial curing. Once covered by substructure walling, the foundation can never be inspected again. That is why we document it before it disappears.</p>
+        <div class="stage-specs">
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> 700mm minimum depth</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> 150mm hardcore base</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Correct concrete mix ratio</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Full photographic record</span>
+        </div>
+        <div class="pay-gate"><i class="fas fa-lock-open" aria-hidden="true"></i> Stage 2 Payment Released</div>
+      </div>
+    </div>
+
+    <div class="build-stage anim">
+      <div class="build-stage__num" aria-hidden="true">03</div>
+      <div class="build-stage__body">
+        <h3>Substructure Walling &amp; DPC</h3>
+        <p>Walling below the Damp Proof Course level. Every course is levelled and plumbed as it rises. The DPC — a physical barrier against rising damp — is installed at the correct height and overlapped correctly at all joins and corners.</p>
+        <p>A DPC installed incorrectly results in damp walls within years. This is one of the most common causes of cracking and paint failure in Zimbabwean homes built by unaccountable builders. We photograph the DPC placement before it is covered by mortar.</p>
+        <div class="stage-specs">
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Correct DPC height</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> 150mm DPC overlap at joins</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Full-bed mortar joints</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Plumb checks every metre</span>
+        </div>
+        <div class="pay-gate"><i class="fas fa-lock-open" aria-hidden="true"></i> Stage 3 Payment Released</div>
+      </div>
+    </div>
+
+    <div class="build-stage anim">
+      <div class="build-stage__num" aria-hidden="true">04</div>
+      <div class="build-stage__body">
+        <h3>Superstructure Walling to Window Level</h3>
+        <p>Above DPC to window sill height — where the interior room layout becomes physically visible for the first time. Door and window openings are formed, dimensions verified against the plan, and all walling checked for plumb and level at each course.</p>
+        <p>Window sill level is also where embedded plumbing sleeves must be positioned before walling continues. We coordinate with the plumber at this point so nothing is missed before the walls close up.</p>
+        <div class="stage-specs">
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Opening dimensions verified</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Window sill height confirmed</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Plumbing sleeve coordination</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Level and plumb at every course</span>
+        </div>
+        <div class="pay-gate"><i class="fas fa-lock-open" aria-hidden="true"></i> Stage 4 Payment Released</div>
+      </div>
+    </div>
+
+    <div class="build-stage anim">
+      <div class="build-stage__num" aria-hidden="true">05</div>
+      <div class="build-stage__body">
+        <h3>Window Level to Lintel Level</h3>
+        <p>Window frame height through to lintel height. Lintels — reinforced concrete beams — are cast or installed over every door and window opening to carry the load of the wall above the gap. An undersized or under-reinforced lintel will crack the wall above it over time.</p>
+        <p>We cast lintels in the correct size for each opening span and with the correct steel reinforcement. No pre-cast shortcuts for spans that require in-situ concrete.</p>
+        <div class="stage-specs">
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Correctly sized RC lintels</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Steel reinforcement per span</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> All openings covered</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Lintel cure time observed</span>
+        </div>
+        <div class="pay-gate"><i class="fas fa-lock-open" aria-hidden="true"></i> Stage 5 Payment Released</div>
+      </div>
+    </div>
+
+    <div class="build-stage anim">
+      <div class="build-stage__num" aria-hidden="true">06</div>
+      <div class="build-stage__body">
+        <h3>Lintel Level to Wall Plate</h3>
+        <p>The final walling stage — from lintel level to the wall plate, the horizontal beam on which the roof structure will rest. This is where the wall reaches its full height and the structural envelope of the building is complete.</p>
+        <p>The wall plate is secured at the correct height and level. Once signed off, the structural masonry phase is complete and the roof has a level, solid base to work from.</p>
+        <div class="stage-specs">
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Walling to plan height</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Level wall plate installation</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Full-height plumb verification</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Client sign-off before roofing</span>
+        </div>
+        <div class="pay-gate"><i class="fas fa-lock-open" aria-hidden="true"></i> Stage 6 Payment Released</div>
+      </div>
+    </div>
+
+    <div class="build-stage anim">
+      <div class="build-stage__num" aria-hidden="true">07</div>
+      <div class="build-stage__body">
+        <h3>Final Handover &amp; Documentation</h3>
+        <p>Before the final payment releases, a full client walkthrough is conducted. Every stage's photographs are compiled and handed over as a permanent build record. Punch-list items are resolved. The client confirms in writing that the work matches the contracted scope.</p>
+        <p>You receive: a complete photographic record from foundation to wall plate, a stage-payment receipt trail, and your project manager's contact for any post-build questions. The relationship doesn't end at handover.</p>
+        <div class="stage-specs">
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Full client walkthrough</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Punch-list resolution</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Build photo record handed over</span>
+          <span class="spec-tag"><i class="fas fa-circle-check" aria-hidden="true"></i> Signed completion certificate</span>
+        </div>
+        <div class="pay-gate"><i class="fas fa-lock-open" aria-hidden="true"></i> Final Payment Released</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DAILY UPDATES -->
+<section class="section" aria-labelledby="updates-heading">
+  <div class="container">
+    <div class="grid-2" style="gap:60px;align-items:center;">
+      <div class="anim">
+        <span class="eyebrow">Daily Communication</span>
+        <h2 id="updates-heading">Your Site in Your Pocket</h2>
+        <p class="mt-16">Most homeowners can only visit the site once or twice a week. That leaves four to five days of work unseen. In those unsupervised days, most construction fraud and most quality failures happen.</p>
+        <p class="mt-16">Our project manager sends you a WhatsApp update at the end of every working day on site — not a vague message, but a factual report covering what was completed, what materials were used, and what starts tomorrow.</p>
+        <p class="mt-16">If something unexpected comes up — a material shortage, a plan deviation, a weather delay — you hear about it the same day, with a proposed solution attached. You are never the last person to know.</p>
+      </div>
+      <div class="anim">
+        <div class="wa-mock">
+          <div class="wa-mock__label">Sample Daily WhatsApp Update</div>
+          <div class="wa-bubble wa-bubble--in">
+            <p>Good evening. Site update for today:<br><br>✅ Substructure walling — north and east elevations complete (7 courses).<br>✅ DPC installed on east wing — photos sent separately.<br>📦 55 bags of cement remaining from 80 delivered.<br>📅 Tomorrow: south elevation substructure begins. 7:00am start.</p>
+            <div class="wa-bubble__time">SquareBuild PM · 5:42 PM ✓✓</div>
+          </div>
+          <div class="wa-bubble wa-bubble--out">
+            <p>Thank you. Please confirm DPC level is correct on east side before covering it.</p>
+            <div class="wa-bubble__time">You · 5:51 PM ✓✓</div>
+          </div>
+          <div class="wa-bubble wa-bubble--in">
+            <p>Confirmed. DPC sits at 150mm above finished external ground level as per plan. Photo 4 in today's set shows the measurement. Will not be covered until you confirm you've seen it.</p>
+            <div class="wa-bubble__time">SquareBuild PM · 5:58 PM ✓✓</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- CTA -->
+<section class="cta-banner" aria-label="Start your project">
+  <div class="container">
+    <span class="eyebrow">Start Your Project</span>
+    <h2>You've Seen the Process.<br><em>Now Let's Apply It to Your Build.</em></h2>
+    <p>Send us your building plan, your location, and your timeline. We'll return a written, stage-by-stage labour quotation within 48 hours.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a href="https://wa.me/263783546566?text=Hi%20SquareBuild%2C%20I%27d%20like%20to%20get%20a%20stage-by-stage%20quote%20for%20my%20project." class="btn btn--wa" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i> Get a Quote on WhatsApp
+      </a>
+      <a href="pricing.html" class="btn btn--ghost">View Our Pricing</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="logo" aria-label="SquareBuild Home">
+          <div class="logo__mark" aria-hidden="true"></div>
+          <div class="logo__text"><span class="logo__name">SquareBuild</span><span class="logo__sub">Construction Services</span></div>
+        </a>
+        <p>Labour-only construction for homeowners, cooperatives, and developers across Zimbabwe. Precision, accountability, and vetted artisans on every project.</p>
+        <span class="footer__tagline">Built Tight. Built Square.</span>
+      </div>
+      <div class="footer__col">
+        <h5>Navigate</h5>
+        <a href="index.html">Home</a><a href="about.html">About SquareBuild</a>
+        <a href="services.html">Our Services</a><a href="process.html">How We Build</a>
+        <a href="pricing.html">Pricing</a><a href="contact.html">Contact Us</a>
+      </div>
+      <div class="footer__col">
+        <h5>Services</h5>
+        <a href="services.html">New Builds</a><a href="services.html">Bricklaying</a>
+        <a href="services.html">Tiling — $3/sqm</a><a href="services.html">Plastering</a>
+        <a href="services.html">Roofing</a><a href="services.html">Electrical &amp; Solar</a>
+        <a href="services.html">Renovations</a>
+      </div>
+      <div class="footer__col">
+        <h5>Contact</h5>
+        <div class="footer__ci"><i class="fab fa-whatsapp" aria-hidden="true"></i><a href="https://wa.me/263783546566" target="_blank" rel="noopener noreferrer">+263 783 546 566</a></div>
+        <div class="footer__ci"><i class="fas fa-phone" aria-hidden="true"></i><a href="tel:+263783546566">+263 783 546 566</a></div>
+        <div class="footer__ci"><i class="fas fa-envelope" aria-hidden="true"></i><a href="mailto:info@squarebuild.co.zw">info@squarebuild.co.zw</a></div>
+        <div class="footer__ci"><i class="fas fa-location-dot" aria-hidden="true"></i><span>19031 Zengeza 5, Chitungwiza, Zimbabwe</span></div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="footer__copy">&copy; <span class="js-year"></span> SquareBuild Construction Services. All rights reserved.</div>
+      <div class="footer__copy">Chitungwiza · Harare · All of Zimbabwe</div>
+    </div>
+  </div>
+</footer>
+
+<!-- STICKY MOBILE CTA -->
+<div class="sticky-cta" id="sticky-cta" role="complementary" aria-label="Quick quote">
+  <div class="sticky-cta__text">
+    <strong>Get a Free Quote</strong>
+    Written &amp; itemised · 48hr turnaround
+  </div>
+  <a href="https://wa.me/263783546566?text=Hi%20SquareBuild%2C%20I%27d%20like%20a%20free%20quote%20for%20my%20project." class="btn btn--wa" target="_blank" rel="noopener noreferrer" aria-label="Get quote on WhatsApp">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i> Get Quote
+  </a>
+</div>
+
+<!-- FLOATING WA (desktop only) -->
+<a href="https://wa.me/263783546566?text=Hi%20SquareBuild%2C%20I%27d%20like%20to%20discuss%20my%20project." class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+  <i class="fab fa-whatsapp" aria-hidden="true"></i><span>Chat with Us</span>
+</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>

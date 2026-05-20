@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Construction Services Zimbabwe — Bricklaying, Tiling, Plastering, Roofing | SquareBuild</title>
+  <meta name="description" content="Labour-only construction services across Zimbabwe: new builds, Class 1 & 2 bricklaying, tiling at $3/sqm, plastering, roofing, electrical wiring, solar, and renovations. Harare & nationwide.">
+  <meta name="keywords" content="bricklaying Zimbabwe, tiling Harare, plastering Chitungwiza, roofing Zimbabwe, electrical wiring Harare, solar installation Zimbabwe, construction services Harare, builder Zimbabwe">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://squarebuild.co.zw/services.html">
+  <meta property="og:title" content="Construction Services — SquareBuild Zimbabwe">
+  <meta property="og:description" content="Full-range labour-only construction services. Tiling at $3/sqm. Bricklaying, plastering, roofing, electrical & solar. Serving all of Zimbabwe.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Per-service full-width blocks */
+    .svc-full { padding:var(--pad-sec) 0; border-bottom:1px solid var(--border); }
+    .svc-full:last-child { border-bottom:none; }
+    .svc-full:nth-child(even) { background:var(--bg-light); }
+    .svc-full__grid { display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:start; }
+    .svc-full:nth-child(even) .svc-full__grid { direction:rtl; }
+    .svc-full:nth-child(even) .svc-full__grid > * { direction:ltr; }
+    .svc-label { display:inline-flex; align-items:center; gap:8px; padding:5px 13px; background:var(--navy); border-radius:var(--r); font-size:10px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,.6); margin-bottom:16px; }
+    .svc-full h2 { font-size:clamp(28px,4vw,50px); text-transform:uppercase; color:var(--navy); margin-bottom:14px; line-height:1.05; }
+    .svc-full p { margin-bottom:14px; }
+    .svc-detail-list { display:flex; flex-direction:column; gap:10px; margin:20px 0; }
+    .svc-detail-item { display:flex; gap:10px; align-items:flex-start; }
+    .svc-detail-item i { color:var(--orange); margin-top:3px; flex-shrink:0; font-size:13px; }
+    .svc-detail-item span { font-size:14px; color:var(--text-mid); }
+    .svc-visual { border-radius:var(--r-md); background:var(--navy); padding:36px; min-height:320px; display:flex; flex-direction:column; justify-content:space-between; position:relative; overflow:hidden; }
+    .svc-visual::before { content:''; position:absolute; top:-40px; right:-40px; width:160px; height:160px; border:2px solid rgba(230,126,34,.12); border-radius:50%; pointer-events:none; }
+    .svc-visual::after  { content:''; position:absolute; bottom:-60px; left:-60px; width:200px; height:200px; border:2px solid rgba(230,126,34,.07); border-radius:50%; pointer-events:none; }
+    .svc-visual__ico { font-size:52px; color:var(--orange); margin-bottom:16px; opacity:.85; position:relative; z-index:1; }
+    .svc-visual h3 { font-size:clamp(26px,3vw,42px); text-transform:uppercase; color:#fff; line-height:1.05; position:relative; z-index:1; }
+    .svc-visual__tag { position:relative; z-index:1; margin-top:auto; padding-top:24px; }
+    .svc-visual__tag span { display:inline-block; background:rgba(230,126,34,.15); border:1px solid rgba(230,126,34,.3); border-radius:var(--r); padding:6px 14px; font-family:var(--font-display); font-size:20px; font-weight:700; color:var(--orange); }
+    .spec-callout { background:var(--bg-off); border-left:3px solid var(--orange); padding:14px 18px; border-radius:0 var(--r) var(--r) 0; margin-top:20px; }
+    .spec-callout p { font-size:13px; color:var(--text-mid); margin:0; }
+    .tiling-price-blk { background:var(--orange-pale); border:1px solid rgba(230,126,34,.25); border-radius:var(--r-md); padding:20px; margin-top:20px; display:flex; align-items:center; gap:16px; flex-wrap:wrap; }
+    @media(max-width:860px) {
+      .svc-full__grid { grid-template-columns:1fr; gap:32px; }
+      .svc-full:nth-child(even) .svc-full__grid { direction:ltr; }
+      .svc-visual { min-height:200px; padding:28px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav__inner">
+    <a href="index.html" class="logo" aria-label="SquareBuild — Home">
+      <div class="logo__mark" aria-hidden="true"></div>
+      <div class="logo__text">
+        <span class="logo__name">SquareBuild</span>
+        <span class="logo__sub">Construction Services</span>
+      </div>
+    </a>
+    <div class="nav__links" role="menubar">
+      <a href="index.html" role="menuitem">Home</a>
+      <a href="about.html" role="menuitem">About</a>
+      <a href="services.html" role="menuitem">Services</a>
+      <a href="process.html" role="menuitem">How We Build</a>
+      <a href="pricing.html" role="menuitem">Pricing</a>
+      <a href="contact.html" role="menuitem">Contact</a>
+    </div>
+    <a href="https://wa.me/263783546566?text=Hi%20SquareBuild%2C%20I%27d%20like%20to%20get%20a%20quote%20for%20my%20project." class="btn btn--primary nav__cta-btn" target="_blank" rel="noopener noreferrer" aria-label="Get a quote on WhatsApp">
+      <i class="fab fa-whatsapp" aria-hidden="true"></i> Get a Quote
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<nav class="nav__drawer" id="nav-drawer" aria-label="Mobile navigation">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="process.html">How We Build</a>
+  <a href="pricing.html">Pricing</a>
+  <a href="contact.html">Contact</a>
+  <a href="https://wa.me/263783546566?text=Hi%20SquareBuild%2C%20I%27d%20like%20to%20get%20a%20quote." class="btn btn--wa" target="_blank" rel="noopener noreferrer">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp
+  </a>
+</nav>
+<div class="nav__overlay" id="nav-overlay"></div>
+
+<!-- PAGE HERO -->
+<header class="page-hero" role="banner">
+  <div class="container">
+    <div class="page-hero__inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a><span class="sep" aria-hidden="true">/</span><span class="cur" aria-current="page">Services</span>
+      </nav>
+      <h1>Every Service.<br>One Standard.</h1>
+      <p class="page-hero__sub">All services are labour-only. You supply the materials — we manage them on site and build with precision. From the first brick to the final fixture, the same standards apply.</p>
+    </div>
+  </div>
+</header>
+
+<!-- TICKER -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span class="ticker__item">New Builds <span class="ticker__sep">■</span></span>
+    <span class="ticker__item">Bricklaying — Class 1 &amp; 2 <span class="ticker__sep">■</span></span>
+    <span class="ticker__item">Tiling — $3/sqm Labour <span class="ticker__sep">■</span></span>
+    <span class="ticker__item">Plastering &amp; Skimming <span class="ticker__sep">■</span></span>
+    <span class="ticker__item">Roofing &amp; Ceilings <span class="ticker__sep">■</span></span>
+    <span class="ticker__item">Electrical &amp; Solar <span class="ticker__sep">■</span></span>
+    <span class="ticker__item">Renovations <span class="ticker__sep">■</span></span>
+    <span class="ticker__item">New Builds <span class="ticker__sep">■</span></span>
+    <span class="ticker__item">Bricklaying — Class 1 &amp; 2 <span class="ticker__sep">■</span></span>
+    <span class="ticker__item">Tiling — $3/sqm Labour <span class="ticker__sep">■</span></span>
+    <span class="ticker__item">Plastering &amp; Skimming <span class="ticker__sep">■</span></span>
+    <span class="ticker__item">Roofing &amp; Ceilings <span class="ticker__sep">■</span></span>
+    <span class="ticker__item">Electrical &amp; Solar <span class="ticker__sep">■</span></span>
+    <span class="ticker__item">Renovations <span class="ticker__sep">■</span></span>
+  </div>
+</div>
+
+<main id="main-content">
+
+<!-- SERVICE 1: NEW BUILDS -->
+<article class="svc-full">
+  <div class="container">
+    <div class="svc-full__grid anim">
+      <div>
+        <div class="svc-label" aria-hidden="true"><i class="fas fa-building"></i> Full House Construction</div>
+        <h2>New House Builds in Zimbabwe</h2>
+        <p>A new home is not just bricks and mortar — it is a family's largest financial commitment, and a structure that will outlast everyone involved in building it. SquareBuild approaches every new build with that weight in mind.</p>
+        <p>We manage the full construction process from setting out the first peg through to wall plate, under a documented project management system. Your approved plan is the standing instruction. Every deviation requires your written sign-off before it happens.</p>
+        <ul class="svc-detail-list" aria-label="New build service includes">
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Setting out, profiling, and foundation excavation</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Substructure and superstructure bricklaying</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Lintel installation and window-level bricklaying</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Wall plate and structural completion</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Stage-documented handover at every level</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Daily WhatsApp progress updates to the client</span></li>
+        </ul>
+        <a href="https://wa.me/263783546566?text=Hi%20SquareBuild%2C%20I%27m%20interested%20in%20a%20new%20build%20project%20and%20would%20like%20a%20quote." class="btn btn--primary mt-24" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-whatsapp" aria-hidden="true"></i> Get a New Build Quote
+        </a>
+      </div>
+      <div>
+        <div class="svc-visual" aria-hidden="true">
+          <div class="svc-visual__ico"><i class="fas fa-building"></i></div>
+          <h3>From First Peg<br>to Wall Plate</h3>
+          <div class="svc-visual__tag"><span>Scope-Based Pricing</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- SERVICE 2: BRICKLAYING -->
+<article class="svc-full">
+  <div class="container">
+    <div class="svc-full__grid anim">
+      <div>
+        <div class="svc-label" aria-hidden="true"><i class="fas fa-trowel-bricks"></i> Structural Masonry</div>
+        <h2>Class 1 &amp; 2 Bricklaying &amp; Masonry</h2>
+        <p>The walls are where the money is — and where most construction fraud hides. An off-plumb wall, a poorly levelled course, a skimped bed joint. These defects are invisible until they're catastrophic.</p>
+        <p>Our Class 1 and Class 2 bricklayers work to a builder's square and spirit level on every course, every corner, every time. Not because we're showing off — because a wall built correctly once costs nothing to maintain for thirty years.</p>
+        <ul class="svc-detail-list" aria-label="Bricklaying service includes">
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Foundation and hardcore preparation</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>DPC (Damp Proof Course) installation at correct height</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Substructure walling below DPC</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Superstructure walling to lintel, window, and wall plate level</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Reinforced concrete lintels over all openings</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Plumb and level verification at each stage</span></li>
+        </ul>
+        <div class="spec-callout">
+          <p><strong style="color:var(--navy);">The SquareBuild Foundation Standard:</strong> 700mm minimum depth · 150mm hardcore base · DPC at correct damp-proof height. Photographed before any walling begins. Every single project.</p>
+        </div>
+        <a href="https://wa.me/263783546566?text=Hi%20SquareBuild%2C%20I%27m%20interested%20in%20bricklaying%20services%20and%20would%20like%20a%20quote." class="btn btn--primary mt-24" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-whatsapp" aria-hidden="true"></i> Get a Bricklaying Quote
+        </a>
+      </div>
+      <div>
+        <div class="svc-visual" aria-hidden="true">
+          <div class="svc-visual__ico"><i class="fas fa-trowel-bricks"></i></div>
+          <h3>Plumb.<br>Level.<br>Square.</h3>
+          <div class="svc-visual__tag"><span>Scope-Based Pricing</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- SERVICE 3: TILING -->
+<article class="svc-full">
+  <div class="container">
+    <div class="svc-full__grid anim">
+      <div>
+        <div class="svc-label" aria-hidden="true"><i class="fas fa-table-cells-large"></i> Floor &amp; Wall Tiling</div>
+        <h2>Precision Floor &amp; Wall Tiling</h2>
+        <p>A tiled floor tells the whole story — because bad tiling announces itself quickly. Hollow spots under tiles that crack underfoot. Grout lines that creep wider. Lippage that trips you up. The kind of work that was done fast, not right.</p>
+        <p>SquareBuild tilers set out before they lay a single tile — establishing the centre point, checking the screed level, and confirming the layout with the client before a drop of adhesive is mixed.</p>
+        <ul class="svc-detail-list" aria-label="Tiling service includes">
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Floor tiling — all room types and tile formats</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Wall tiling — kitchen, bathroom, exterior</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Pre-lay set-out and centre-point establishment</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Zero hollow-spot laying technique</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Consistent grout joint width throughout</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Grouting and finishing to manufacturer specification</span></li>
+        </ul>
+        <div class="tiling-price-blk">
+          <div>
+            <div style="font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--orange-deep);margin-bottom:4px;">Fixed Labour Rate</div>
+            <div style="font-family:var(--font-display);font-size:46px;font-weight:800;color:var(--orange);line-height:1;">$3<span style="font-size:22px;">/sqm</span></div>
+          </div>
+          <p style="font-size:13px;margin:0;max-width:240px;">Labour only. You supply tiles, adhesive, grout, and spacers. Use the calculator on our Pricing page to get an instant labour estimate.</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;" class="mt-24">
+          <a href="pricing.html" class="btn btn--primary"><i class="fas fa-calculator" aria-hidden="true"></i> Tiling Calculator</a>
+          <a href="https://wa.me/263783546566?text=Hi%20SquareBuild%2C%20I%27d%20like%20a%20tiling%20quote.%20My%20area%20is%20approximately%20____sqm." class="btn btn--wa" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" aria-hidden="true"></i> Quick Quote</a>
+        </div>
+      </div>
+      <div>
+        <div class="svc-visual" aria-hidden="true">
+          <div class="svc-visual__ico"><i class="fas fa-table-cells-large"></i></div>
+          <h3>Laid Flat.<br>Laid True.<br>First Time.</h3>
+          <div class="svc-visual__tag"><span>$3 / sqm Labour</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- SERVICE 4: PLASTERING & PAINTING -->
+<article class="svc-full">
+  <div class="container">
+    <div class="svc-full__grid anim">
+      <div>
+        <div class="svc-label" aria-hidden="true"><i class="fas fa-paint-roller"></i> Finishing Works</div>
+        <h2>Plastering &amp; Painting in Harare &amp; Zimbabwe</h2>
+        <p>Plastering is the last line of structural defence and the first thing every visitor sees. A flat, hard, well-keyed plaster surface protects the brickwork behind it and gives paint something to hold onto for decades.</p>
+        <p>We apply plaster in the correct coats, at the correct thickness, on walls that have been properly prepared. Not skimmed once and handed over. Prepared, applied, scratched, cured, and finished to the level it needs to be.</p>
+        <ul class="svc-detail-list" aria-label="Plastering and painting service includes">
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Internal and external plastering</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Skim coat and fine plaster finishing</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Rendering on face brick and block</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Interior and exterior painting — single and double coat</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Surface preparation, crack filling, and priming</span></li>
+        </ul>
+        <a href="https://wa.me/263783546566?text=Hi%20SquareBuild%2C%20I%27m%20interested%20in%20plastering%20and%20painting%20services." class="btn btn--primary mt-24" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-whatsapp" aria-hidden="true"></i> Get a Quote
+        </a>
+      </div>
+      <div>
+        <div class="svc-visual" aria-hidden="true">
+          <div class="svc-visual__ico"><i class="fas fa-paint-roller"></i></div>
+          <h3>The Finish That<br>Tells The Truth.</h3>
+          <div class="svc-visual__tag"><span>Scope-Based Pricing</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- SERVICE 5: ROOFING -->
+<article class="svc-full">
+  <div class="container">
+    <div class="svc-full__grid anim">
+      <div>
+        <div class="svc-label" aria-hidden="true"><i class="fas fa-house-chimney"></i> Roofing &amp; Ceilings</div>
+        <h2>Roofing &amp; Ceiling Installation</h2>
+        <p>The roof protects everything below it. A poorly built roof is not just a leak — it is a slow deterioration of every wall, ceiling, and floor underneath it. The structural work here must be as precise as anything at foundation level.</p>
+        <p>We install roof trusses to structural specification, lay tiles or sheeting to the correct overlap and fixing density, and fit ceiling boards with the framing and finishing that ensures they stay flat and clean for years.</p>
+        <ul class="svc-detail-list" aria-label="Roofing service includes">
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Roof truss installation and bracing</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Roof tile and IBR / box-rib sheeting installation</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Ridge capping, fascia board, and gutter fitting</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Ceiling board installation and batten framing</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Cornicing and ceiling finishing</span></li>
+        </ul>
+        <a href="https://wa.me/263783546566?text=Hi%20SquareBuild%2C%20I%27m%20interested%20in%20roofing%20and%20ceiling%20services." class="btn btn--primary mt-24" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-whatsapp" aria-hidden="true"></i> Get a Quote
+        </a>
+      </div>
+      <div>
+        <div class="svc-visual" aria-hidden="true">
+          <div class="svc-visual__ico"><i class="fas fa-house-chimney"></i></div>
+          <h3>Sealed.<br>Straight.<br>Secure.</h3>
+          <div class="svc-visual__tag"><span>Scope-Based Pricing</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- SERVICE 6: ELECTRICAL & SOLAR -->
+<article class="svc-full">
+  <div class="container">
+    <div class="svc-full__grid anim">
+      <div>
+        <div class="svc-label" aria-hidden="true"><i class="fas fa-bolt"></i> Electrical Works</div>
+        <h2>Electrical Wiring &amp; Solar Systems</h2>
+        <p>Electrical work in a new build is invisible once the walls are plastered — which is exactly why it must be done correctly the first time. Incorrectly installed wiring is a fire and electrocution risk that cannot be seen or easily fixed after the fact.</p>
+        <p>We work with certified electricians for all new residential wiring, DB board installation, and solar system integration — including inverters, battery banks, and solar panel mounting. Done to code, documented, and testable.</p>
+        <ul class="svc-detail-list" aria-label="Electrical and solar service includes">
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>New build house wiring — first and second fix</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Distribution board (DB board) installation</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Socket, switch, and light point installation</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Solar panel mounting and wiring</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Inverter and battery bank installation</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>ZESA connection preparation and testing</span></li>
+        </ul>
+        <a href="https://wa.me/263783546566?text=Hi%20SquareBuild%2C%20I%27m%20interested%20in%20electrical%20wiring%20and%20solar%20installation%20services." class="btn btn--primary mt-24" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-whatsapp" aria-hidden="true"></i> Get a Quote
+        </a>
+      </div>
+      <div>
+        <div class="svc-visual" aria-hidden="true">
+          <div class="svc-visual__ico"><i class="fas fa-solar-panel"></i></div>
+          <h3>Wired Right.<br>Solar Ready.</h3>
+          <div class="svc-visual__tag"><span>Scope-Based Pricing</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- SERVICE 7: RENOVATIONS -->
+<article class="svc-full">
+  <div class="container">
+    <div class="svc-full__grid anim">
+      <div>
+        <div class="svc-label" aria-hidden="true"><i class="fas fa-screwdriver-wrench"></i> Renovation Works</div>
+        <h2>Home Renovations &amp; Expansions</h2>
+        <p>Renovating an existing home carries a unique set of risks — the structure is already lived in, and the work must be managed without making a client's situation worse before it gets better.</p>
+        <p>We approach renovations with the same stage-documentation system as new builds. Before we demolish or break anything, we record what exists. Before we seal anything up, we document what went in. Same standards. Same accountability.</p>
+        <ul class="svc-detail-list" aria-label="Renovations service includes">
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Room additions and structural expansions</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Internal remodelling and partition walls</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Re-tiling and plaster repairs</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Roof repairs and replacement</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>Crack repair and structural remediation</span></li>
+          <li class="svc-detail-item"><i class="fas fa-check" aria-hidden="true"></i><span>External boundary walls and garden paving</span></li>
+        </ul>
+        <a href="https://wa.me/263783546566?text=Hi%20SquareBuild%2C%20I%27d%20like%20to%20discuss%20a%20renovation%20project%20at%20my%20property." class="btn btn--primary mt-24" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-whatsapp" aria-hidden="true"></i> Discuss Your Renovation
+        </a>
+      </div>
+      <div>
+        <div class="svc-visual" aria-hidden="true">
+          <div class="svc-visual__ico"><i class="fas fa-screwdriver-wrench"></i></div>
+          <h3>Fixed Right.<br>Not Just<br>Fixed Over.</h3>
+          <div class="svc-visual__tag"><span>Scope-Based Pricing</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</article>
+
+</main>
+
+<!-- CTA BANNER -->
+<section class="cta-banner" aria-label="Get a quote">
+  <div class="container">
+    <span class="eyebrow">Any Service. Any Location in Zimbabwe.</span>
+    <h2>Tell Us What You're Building.<br><em>We'll Tell You What It Costs.</em></h2>
+    <p>Written, itemised labour quotation within 48 hours. No vague estimates. No verbal figures that change once work starts.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a href="https://wa.me/263783546566?text=Hi%20SquareBuild%2C%20I%27d%20like%20a%20quote%20for%20the%20following%20work%3A" class="btn btn--wa" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i> Get a Quote on WhatsApp
+      </a>
+      <a href="process.html" class="btn btn--ghost">See How We Build</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="logo" aria-label="SquareBuild Home">
+          <div class="logo__mark" aria-hidden="true"></div>
+          <div class="logo__text"><span class="logo__name">SquareBuild</span><span class="logo__sub">Construction Services</span></div>
+        </a>
+        <p>Labour-only construction for homeowners, cooperatives, and developers across Zimbabwe. Precision, accountability, and vetted artisans on every project.</p>
+        <span class="footer__tagline">Built Tight. Built Square.</span>
+      </div>
+      <div class="footer__col">
+        <h5>Navigate</h5>
+        <a href="index.html">Home</a><a href="about.html">About SquareBuild</a>
+        <a href="services.html">Our Services</a><a href="process.html">How We Build</a>
+        <a href="pricing.html">Pricing</a><a href="contact.html">Contact Us</a>
+      </div>
+      <div class="footer__col">
+        <h5>Services</h5>
+        <a href="services.html">New Builds</a><a href="services.html">Bricklaying</a>
+        <a href="services.html">Tiling — $3/sqm</a><a href="services.html">Plastering</a>
+        <a href="services.html">Roofing</a><a href="services.html">Electrical &amp; Solar</a>
+        <a href="services.html">Renovations</a>
+      </div>
+      <div class="footer__col">
+        <h5>Contact</h5>
+        <div class="footer__ci"><i class="fab fa-whatsapp" aria-hidden="true"></i><a href="https://wa.me/263783546566" target="_blank" rel="noopener noreferrer">+263 783 546 566</a></div>
+        <div class="footer__ci"><i class="fas fa-phone" aria-hidden="true"></i><a href="tel:+263783546566">+263 783 546 566</a></div>
+        <div class="footer__ci"><i class="fas fa-envelope" aria-hidden="true"></i><a href="mailto:info@squarebuild.co.zw">info@squarebuild.co.zw</a></div>
+        <div class="footer__ci"><i class="fas fa-location-dot" aria-hidden="true"></i><span>19031 Zengeza 5, Chitungwiza, Zimbabwe</span></div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="footer__copy">&copy; <span class="js-year"></span> SquareBuild Construction Services. All rights reserved.</div>
+      <div class="footer__copy">Chitungwiza · Harare · All of Zimbabwe</div>
+    </div>
+  </div>
+</footer>
+
+<!-- STICKY MOBILE CTA -->
+<div class="sticky-cta" id="sticky-cta" role="complementary" aria-label="Quick quote">
+  <div class="sticky-cta__text">
+    <strong>Get a Free Quote</strong>
+    Written &amp; itemised · 48hr turnaround
+  </div>
+  <a href="https://wa.me/263783546566?text=Hi%20SquareBuild%2C%20I%27d%20like%20a%20free%20quote%20for%20my%20project." class="btn btn--wa" target="_blank" rel="noopener noreferrer" aria-label="Get quote on WhatsApp">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i> Get Quote
+  </a>
+</div>
+
+<!-- FLOATING WA (desktop only) -->
+<a href="https://wa.me/263783546566?text=Hi%20SquareBuild%2C%20I%27d%20like%20to%20discuss%20my%20project." class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+  <i class="fab fa-whatsapp" aria-hidden="true"></i><span>Chat with Us</span>
+</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>
